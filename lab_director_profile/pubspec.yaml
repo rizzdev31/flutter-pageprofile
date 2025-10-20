@@ -87,3 +87,8 @@ flutter:
   #
   # For details regarding fonts from package dependencies,
   # see https://flutter.dev/to/font-from-package
+  # Tambahkan konfigurasi assets di sini
+  assets:
+    - assets/
+    # atau bisa spesifik per file:
+    # - assets/images/profile.jpg

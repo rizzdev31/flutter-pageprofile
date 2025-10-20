@@ -71,14 +71,14 @@ class DirectorProfilePage extends StatelessWidget {
                             ),
                           ],
                         ),
-                        child: const CircleAvatar(
+                        child: CircleAvatar(
                           radius: 60,
                           backgroundColor: Colors.white,
-                          child: Icon(
-                            Icons.person,
-                            size: 70,
-                            color: Colors.blue,
-                          ),
+                          backgroundImage: const AssetImage('assets/profile.png'),
+                          onBackgroundImageError: (exception, stackTrace) {
+                            // Fallback jika gambar tidak ditemukan
+                          },
+                          child: Container(), // Empty container untuk fallback icon
                         ),
                       ),
                       const SizedBox(height: 20),
@@ -126,7 +126,7 @@ class DirectorProfilePage extends StatelessWidget {
                       _buildInfoCard(
                         icon: Icons.email,
                         title: 'Email',
-                        subtitle: 'ahmad.fadillah@lab.ac.id',
+                        subtitle: 'Muhammadnurrifqibaharis@lab.ac.id',
                         color: Colors.red,
                       ),
                       const SizedBox(height: 12),
@@ -348,7 +348,7 @@ class DetailProfilePage extends StatelessWidget {
                 title: 'Tentang',
                 icon: Icons.info_outline,
                 content:
-                    'Dr. Ahmad Fadillah adalah seorang akademisi dan peneliti dengan pengalaman lebih dari 15 tahun dalam bidang bioteknologi dan manajemen laboratorium. Beliau menyelesaikan pendidikan S3 di bidang Bioteknologi dari Universitas terkemuka.',
+                    'Muhammad Nur Rifqi Baharis adalah seorang akademisi dan peneliti dengan pengalaman lebih dari 15 tahun dalam bidang bioteknologi dan manajemen laboratorium. Beliau menyelesaikan pendidikan S3 di bidang Bioteknologi dari Universitas terkemuka.',
               ),
               const SizedBox(height: 20),
               _buildSection(
